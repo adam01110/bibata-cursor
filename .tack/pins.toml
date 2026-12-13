@@ -10,7 +10,7 @@ url = "github:denful/import-tree"
 group = "core"
 
 [inputs.nixpkgs]
-url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
 group = "core"
 
 [inputs.treefmt-nix]

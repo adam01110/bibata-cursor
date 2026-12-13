@@ -2,7 +2,7 @@
   "$declared": {
     "flake-parts": "github:hercules-ci/flake-parts",
     "import-tree": "github:denful/import-tree",
-    "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable",
+    "nixpkgs": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst",
     "treefmt-nix": "github:numtide/treefmt-nix"
   },
   "flake-parts": {
@@ -24,13 +24,11 @@
     "public": true
   },
   "nixpkgs": {
-    "type": "github",
-    "owner": "NixOS",
-    "repo": "nixpkgs",
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1140914.5845f98838c9/nixexprs.tar.zst?lastModified=1797024251&rev=5845f98838c97f955775009bea141c8e442b692c",
     "rev": "5845f98838c97f955775009bea141c8e442b692c",
-    "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
-    "lastModified": 1797024251,
-    "public": true
+    "narHash": "sha256-xAEEzGwcA8fmOi+Ru9FYV3NxOk5dY4TaR9F99weRPB4=",
+    "lastModified": 1797024251
   },
   "treefmt-nix": {
     "type": "github",
