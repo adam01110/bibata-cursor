@@ -1,7 +1,7 @@
 {
   "$declared": {
     "flake-parts": "github:hercules-ci/flake-parts",
-    "import-tree": "github:vic/import-tree",
+    "import-tree": "github:denful/import-tree",
     "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable",
     "treefmt-nix": "github:numtide/treefmt-nix"
   },
@@ -16,7 +16,7 @@
   },
   "import-tree": {
     "type": "github",
-    "owner": "vic",
+    "owner": "denful",
     "repo": "import-tree",
     "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
     "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",

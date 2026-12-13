@@ -6,7 +6,7 @@ url = "github:hercules-ci/flake-parts"
 group = "core"
 
 [inputs.import-tree]
-url = "github:vic/import-tree"
+url = "github:denful/import-tree"
 group = "core"
 
 [inputs.nixpkgs]
