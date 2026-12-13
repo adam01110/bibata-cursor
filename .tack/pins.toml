@@ -1,0 +1,18 @@
+[all_follow]
+nixpkgs = "nixpkgs"
+
+[inputs.flake-parts]
+url = "github:hercules-ci/flake-parts"
+group = "core"
+
+[inputs.import-tree]
+url = "github:vic/import-tree"
+group = "core"
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+group = "core"
+
+[inputs.treefmt-nix]
+url = "github:numtide/treefmt-nix"
+group = "dev"

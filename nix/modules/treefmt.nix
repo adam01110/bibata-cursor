@@ -33,28 +33,32 @@
       keep-sorted.enable = true;
     };
 
-    treefmt.settings.formatter = {
-      svgo = {
-        command = "${pkgs.svgo}/bin/svgo";
-        includes = ["*.svg"];
-        options = [
-          "--multipass"
-          "--quiet"
-        ];
+    treefmt.settings = {
+      formatter = {
+        svgo = {
+          command = "${pkgs.svgo}/bin/svgo";
+          includes = ["*.svg"];
+          options = [
+            "--multipass"
+            "--quiet"
+          ];
+        };
       };
-    };
 
-    treefmt.settings.global.excludes = [
-      # keep-sorted start
-      "*.py[cod]"
-      "__pycache__/*"
-      "bin/*"
-      "bitmaps/*"
-      "dist/*"
-      "hyprcursor-build/*"
-      "node_modules/*"
-      "result*"
-      # keep-sorted end
-    ];
+      # Tack owns this generated resolver; the guarded builtins.fetchTree form preserves older-Nix compatibility.
+      global.excludes = [
+        # keep-sorted start
+        "*.py[cod]"
+        ".tack/default.nix"
+        "__pycache__/*"
+        "bin/*"
+        "bitmaps/*"
+        "dist/*"
+        "hyprcursor-build/*"
+        "node_modules/*"
+        "result*"
+        # keep-sorted end
+      ];
+    };
   };
 }
