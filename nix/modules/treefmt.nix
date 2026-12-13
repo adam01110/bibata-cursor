@@ -45,12 +45,10 @@
         };
       };
 
-      # Tack owns its generated resolver and lock file; the guarded builtins.fetchTree form preserves older-Nix compatibility.
       global.excludes = [
         # keep-sorted start
         "*.py[cod]"
-        ".tack/default.nix"
-        ".tack/pins.lock.json"
+        ".tack/*"
         "__pycache__/*"
         "bin/*"
         "bitmaps/*"
