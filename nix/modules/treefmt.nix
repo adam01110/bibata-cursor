@@ -27,8 +27,12 @@
       shfmt.enable = true;
       statix.enable = true;
       taplo.enable = true;
-      yamlfmt.enable = true;
       # keep-sorted end
+
+      yamlfmt = {
+        enable = true;
+        settings.formatter.include_document_start = true;
+      };
 
       keep-sorted.enable = true;
     };
