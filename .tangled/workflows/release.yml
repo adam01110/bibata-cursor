@@ -2,16 +2,14 @@ when:
   - event: ["push"]
     tag: ["*"]
   - event: ["manual"]
-engine: "nixery"
+engine: "microvm"
+image: "nixos"
 dependencies:
-  nixpkgs/nixpkgs-unstable:
-    - bun
-    - coreutils
-    - curl
-    - git
-    - jq
-    - ouch
-    - xxd
+  - "bun"
+  - "curl"
+  - "jq"
+  - "ouch"
+  - "xxd"
 environment:
   ATP_IDENTIFIER: "adam0.dev"
   PUPPETEER_SKIP_DOWNLOAD: "true"

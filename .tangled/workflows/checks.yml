@@ -3,12 +3,11 @@ when:
     branch: ["main"]
   - event: ["pull_request"]
     branch: ["main"]
-engine: "nixery"
-dependencies:
-  nixpkgs/nixpkgs-unstable:
-    - nix
+engine: "microvm"
+image: "nixos"
 steps:
   - name: "Run checks"
     command: |
       set -euo pipefail
-      nix flake check
+      # Some small builds skip the cache unless this is set.
+      nix --extra-experimental-features pipe-operators flake check --print-build-logs --option always-allow-substitutes true
