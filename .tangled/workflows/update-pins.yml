@@ -1,7 +1,7 @@
 when:
   - event: ["schedule"]
     schedule:
-      - cron: "0 8 * * 5"
+      - cron: "10 8 * * 5"
         timezone: "Europe/Amsterdam"
   - event: ["manual"]
 engine: "microvm"
