@@ -2,6 +2,8 @@
   imports = [inputs.treefmt-nix.flakeModule];
 
   perSystem = {pkgs, ...}: {
+    treefmt.projectRootFile = "flake.nix";
+
     treefmt.programs = {
       biome = {
         enable = true;
@@ -18,15 +20,21 @@
         includes = ["*.xml"];
       };
 
-      # keep-sorted start
+      # keep-sorted start block=yes
       alejandra.enable = true;
       deadnix.enable = true;
       nixf-diagnose.enable = true;
+      ruff-check.enable = true;
       ruff-format.enable = true;
       rumdl-format.enable = true;
+      shellcheck = {
+        enable = true;
+        severity = "style";
+      };
       shfmt.enable = true;
       statix.enable = true;
-      taplo.enable = true;
+      tombi.enable = true;
+      yamllint.enable = true;
       # keep-sorted end
 
       yamlfmt = {

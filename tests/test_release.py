@@ -80,6 +80,7 @@ class ReleaseTests(unittest.TestCase):
     def publish(self, **env):
         return subprocess.run(
             ["bash", str(ROOT / "scripts/publish-tangled-artifacts.sh")],
+            check=False,
             cwd=self.repository,
             env=self.env | env,
             capture_output=True,
