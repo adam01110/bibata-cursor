@@ -51,7 +51,7 @@ class ReleaseTests(unittest.TestCase):
             "TANGLED_PIPELINE_KIND": "push",
             "TANGLED_REF_NAME": "2.0.5",
             "ATP_IDENTIFIER": "test.invalid",
-            "ATP_APP_PASSWORD": "test-password",
+            "APP_PASSWORD": "test-password",
             "TANGLED_REPO_NAME": "bibata-cursor",
             "UPLOAD_RECORD": str(self.repository / "uploaded.json"),
         }

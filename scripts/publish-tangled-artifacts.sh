@@ -86,7 +86,7 @@ session=$(curl -fsS -X POST "$pds/xrpc/com.atproto.server.createSession" \
 	-H "Content-Type: application/json" \
 	-d "$(jq -n \
 		--arg identifier "$ATP_IDENTIFIER" \
-		--arg password "$ATP_APP_PASSWORD" \
+		--arg password "$APP_PASSWORD" \
 		'{identifier: $identifier, password: $password}')")
 jwt=$(jq -r .accessJwt <<<"$session")
 did=$(jq -r .did <<<"$session")
